@@ -2,6 +2,8 @@
 
 ## 从零构建一个 AlphaZero 风格的象棋 AI
 
+新增独立动画教程：[NN+MCTS：策略/价值与树搜索](../animated/nn-mcts.html) · [ONNX加强：NNUE与alpha-beta](../animated/onnx-nnue.html)。可离线播放、逐步回退与调参；两条路线及验收结论分别说明。
+
 <div align="center">
   <p><strong>技术栈：</strong>C# (.NET 8) + Python (PyTorch) + ONNX Runtime</p>
   <p><strong>适用对象：</strong>有一定编程基础、想了解 AI + 传统搜索结合的技术爱好者</p>

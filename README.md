@@ -4,6 +4,7 @@
 
 - [面试项目介绍与技术复盘](docs/INTERVIEW_PROJECT_GUIDE.md)：适合面试时介绍项目开发过程、技术细节、问题排查和项目亮点。
 - [开发日志](docs/DEV_LOG.md)：记录 AI 训练、ONNX 集成、MCTS 优化等迭代过程。
+- 动画教程：[NN+MCTS](Learning/animated/nn-mcts.html) · [ONNX加强/NNUE](Learning/animated/onnx-nnue.html)，独立HTML，支持离线分步播放和参数实验。
 
 ## 使用 ONNX 加强引擎
 

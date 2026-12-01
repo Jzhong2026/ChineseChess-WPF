@@ -6,6 +6,12 @@ using ChineseChess.Encoding;
 using ChineseChess.Models;
 using ChineseChess.Services;
 
+if (args.FirstOrDefault() == "--tt-worker")
+{
+    EngineWorkerCommand.Run(args.Skip(1).ToArray());
+    return;
+}
+
 if (args.FirstOrDefault() == "--arena")
 {
     ArenaCommand.Run(args.Skip(1).ToArray());

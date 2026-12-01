@@ -7,6 +7,8 @@
 
 ## 项目完整教程
 
+动画学习入口：[NN+MCTS](animated/nn-mcts.html) · [ONNX加强/NNUE](animated/onnx-nnue.html)。两份HTML可离线打开，支持分步播放、参数实验与源码对照，详见[动画教程说明](animated/README.md)。
+
 👉 **[TUTORIAL/README.md](TUTORIAL/README.md)** — 从零构建 AlphaZero 风格象棋 AI 的完整教程
 
 涵盖：
